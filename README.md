@@ -12,16 +12,7 @@ I am learning web development.
 - 💬 Ask me about NodeJS and Web Development.
 - ⚡ Fun fact: I use Raycast 🚀.
 
-#### Check out my Raycast extensions:
-
-*[DM me](https://x.com/muhammadrizo_y) on Twitter for a free 30-day Raycast Pro trial (AI, Cloud Sync, custom window management, Dictation, custom themes + more)*
-
-<a title="Install knowyourmeme Raycast Extension" href="https://www.raycast.com/muhammadrizo/knowyourmeme"><img src="https://www.raycast.com/muhammadrizo/knowyourmeme/install_button@2x.png?v=1.1" height="64" alt="" style="height: 64px;"></a>
-<a title="Install windows-default-wallpapers Raycast Extension" href="https://www.raycast.com/muhammadrizo/windows-default-wallpapers"><img src="https://www.raycast.com/muhammadrizo/windows-default-wallpapers/install_button@2x.png?v=1.1" height="64" alt="" style="height: 64px;"></a>
-<a href="https://www.raycast.com/muhammadrizo/series-rating-graphs" title="Install series-rating-graphs Raycast Extension"><img src="https://www.raycast.com/muhammadrizo/series-rating-graphs/install_button@2x.png?v=1.1" height="64" style="height: 64px;" alt="" /></a>
-<a href="https://www.raycast.com/muhammadrizo/flameshot" title="Install flameshot Raycast Extension"><img src="https://www.raycast.com/muhammadrizo/flameshot/install_button@2x.png?v=1.1" height="64" style="height: 64px;" alt="" /></a>
-<a href="https://www.raycast.com/muhammadrizo/media-switcher" title="Install media-switcher Raycast Extension"><img src="https://www.raycast.com/muhammadrizo/media-switcher/install_button@2x.png?v=1.1" height="64" style="height: 64px;" alt="" /></a>
-<a href="https://www.raycast.com/muhammadrizo/windhawk" title="Install windhawk Raycast Extension"><img src="https://www.raycast.com/muhammadrizo/windhawk/install_button@2x.png?v=1.1" height="64" style="height: 64px;" alt="" /></a>
+**Check out my [Raycast extensions](https://www.raycast.com/muhammadrizo).**
 
 <br>
 
